@@ -382,4 +382,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Built with ❤️ for connecting students and companies through quality internship experiences.**
+**Built with ❤️ for connecting students and companies through quality internship experiences.**#   a f n a n  
+ 
