@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROXYPROOF</title>
+    <!-- Use the Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Include Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000; /* Black background */
+            color: #e2e8f0; /* Light gray text */
+        }
+
+        .section-card {
+            background-color: #1a202c; /* Dark card background */
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(255, 255, 255, 0.1), 0 4px 6px -2px rgba(255, 255, 255, 0.05);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .heading-underline {
+            position: relative;
+            display: inline-block;
+        }
+
+        .heading-underline::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 70%;
+            height: 4px;
+            background-color: #63b3ed; /* Lighter blue for dark theme */
+            border-radius: 9999px;
+        }
+
+        .feature-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .feature-icon {
+            width: 4rem;
+            height: 4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(255, 255, 255, 0.1), 0 2px 4px -1px rgba(255, 255, 255, 0.06);
+        }
+    </style>
+</head>
+<body class="p-6 md:p-12">
+    <div class="container mx-auto">
+        <!-- Header Section -->
+        <header class="text-center mb-12">
+            <h1 class="text-5xl md:text-6xl font-bold text-gray-100 mb-2">PROXYPROOF</h1>
+            <p class="text-xl text-gray-400">Smart Classroom Management Software</p>
+        </header>
+
+        <!-- Problem Statement Section -->
+        <section class="section-card">
+            <h2 class="text-3xl font-bold mb-6 heading-underline text-white">Problem Statement</h2>
+            <p class="text-lg text-gray-300">
+                The core problem is the issue of <strong>proxy attendance</strong>, where students can get their attendance verified by someone else, undermining academic integrity and fairness. This project, <strong>PROXYPROOF</strong>, aims to solve this with a secure, biometric system.
+            </p>
+        </section>
+
+        <!-- Proposed Solution Section -->
+        <section class="section-card">
+            <h2 class="text-3xl font-bold mb-6 heading-underline text-white">Proposed Solution</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-700 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-blue-300">Biometric Verification</h3>
+                    <p class="text-gray-300">A system that uses <strong>facial recognition</strong> to ensure that only the actual student can verify their presence in the classroom.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-green-300">Secure Records</h3>
+                    <p class="text-gray-300">Integration of <strong>blockchain-style cryptographic security</strong> to ensure attendance records are tamper-proof and authentic.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-yellow-300">Real-Time Monitoring</h3>
+                    <p class="text-gray-300">Real-time fraud detection ensures 100% authentic records and promotes accountability.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Approach Section -->
+        <section class="section-card">
+            <h2 class="text-3xl font-bold mb-6 heading-underline text-white">Technical Approach</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="feature-item">
+                    <div class="feature-icon bg-purple-600 text-purple-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <p class="text-gray-300"><strong>Biometrics</strong>: Facial recognition using AI frameworks.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon bg-pink-600 text-pink-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <p class="text-gray-300"><strong>Backend</strong>: Python & Node.js for server-side logic.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon bg-indigo-600 text-indigo-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 1.1.9 2 2 2h12a2 2 0 002-2V7M4 7h16M4 7L12 3m0 0l8 4M12 3v18"></path></svg>
+                    </div>
+                    <p class="text-gray-300"><strong>Database</strong>: MySQL & Firebase for data storage.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon bg-red-600 text-red-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                    </div>
+                    <p class="text-gray-300"><strong>Security</strong>: Encryption for data protection.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="section-card">
+            <h2 class="text-3xl font-bold mb-6 heading-underline text-white">Impact & Benefits</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-gray-700 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold text-gray-100 mb-2">For Institutions</h3>
+                    <p class="text-gray-300">Stronger credibility, better compliance, and accurate reports.</p>
+                </div>
+                <div class="text-center p-6 bg-gray-700 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold text-gray-100 mb-2">For Students</h3>
+                    <p class="text-gray-300">Equal participation, fairness, and skill-building.</p>
+                </div>
+                <div class="text-center p-6 bg-gray-700 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold text-gray-100 mb-2">For Teachers</h3>
+                    <p class="text-gray-300">Reduced manual burden and accurate reporting.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="text-center text-gray-500 mt-12 text-sm">
+            <p>&copy; 2025 Team Artemis. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
